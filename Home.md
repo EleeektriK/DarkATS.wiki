@@ -1,1 +1,1 @@
-Welcome to the DarkATS wiki!
+![](https://github.com/EleeektriK/DarkATS/blob/master/ганта.png)
